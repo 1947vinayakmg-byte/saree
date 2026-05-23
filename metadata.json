@@ -1,0 +1,6 @@
+{
+  "name": "Swarnam Silks - Premium Luxury Saree Heritage",
+  "description": "An elegant, premium ecommerce experience for traditional Indian silk sarees, featuring exquisite Kanchipuram, Banarasi, Ilkal, and Mysore silk collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
